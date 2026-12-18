@@ -1,0 +1,8 @@
+{
+  "name": "THE DIGITAL ARCHIVE",
+  "description": "An immersive futuristic digital museum and curated portfolio for Pavani Cheja — UI/UX Designer and Developer. Design. Develop. Discover.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

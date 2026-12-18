@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@theme {
+  --color-obsidian: #101114;
+  --color-graphite: #1C1D22;
+  --color-crimson: #C52C3B;
+  --color-silver: #E8E8E8;
+  --color-ivory: #F6F4EF;
+
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  :root {
+    color-scheme: dark;
+    --bg-obsidian: #101114;
+    --bg-graphite: #1C1D22;
+    --accent-crimson: #C52C3B;
+    --text-silver: #E8E8E8;
+    --text-ivory: #F6F4EF;
+  }
+
+  html {
+    background-color: #101114;
+    color: #E8E8E8;
+    font-family: "Inter", ui-sans-serif, system-ui, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #101114;
+    color: #E8E8E8;
+    letter-spacing: 0.01em;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid #C52C3B;
+    outline-offset: 3px;
+  }
+}
+
+.font-display {
+  font-family: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+}
+
+.font-mono-tech {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.smoked-glass {
+  background: linear-gradient(155deg, rgba(28, 29, 34, 0.82) 0%, rgba(16, 17, 20, 0.92) 100%);
+  border: 1px solid rgba(232, 232, 232, 0.11);
+  box-shadow: 0 24px 60px -15px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(246, 244, 239, 0.06);
+}
+
+.hairline-silver {
+  border-color: rgba(232, 232, 232, 0.12);
+}
+
+.architectural-grid {
+  background-image:
+    linear-gradient(to right, rgba(232, 232, 232, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(232, 232, 232, 0.03) 1px, transparent 1px);
+  background-size: 72px 72px;
+}
+
+.reduced-motion *,
+.reduced-motion *::before,
+.reduced-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+}
